@@ -102,7 +102,7 @@ Evaluation metrics include:
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/yourusername/Alzheimer-Disease-Classification-CNN.git
+git clone https://github.com/Olayimka/Alzheimer-Disease-Classification-CNN.git
 ```
 
 2. Install dependencies:
